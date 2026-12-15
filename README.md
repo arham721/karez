@@ -25,5 +25,6 @@ ALL
 QUIT
 ```
 
-## Portfolio
-Connected to [Muhammad Arham's Portfolio](https://github.com/arham721/portfolio).
+## Portfolio & Contact
+- Connected to [Muhammad Arham's Portfolio](https://github.com/arham721/portfolio).
+- **Email:** arhumindus9@gmail.com
